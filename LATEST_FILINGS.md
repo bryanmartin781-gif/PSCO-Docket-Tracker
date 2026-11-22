@@ -1,7 +1,7 @@
 # PSCO Docket Tracker
 
-Last updated: 2026-11-19T18:01:39.795Z
-New filings this cycle: 20 | SABESS-relevant: 1
+Last updated: 2026-11-22T16:56:55.075Z
+New filings this cycle: 2 | SABESS-relevant: 0
 
 ## Background Context
 
@@ -23,6 +23,7 @@ New filings this cycle: 20 | SABESS-relevant: 1
 
 ## [24A-0442E](https://www.dora.state.co.us/pls/efi/EFI.Show_Docket?p_session_id=&p_docket_id=24A-0442E): Public Service Company - 2024 JTS
 
+- **Fri 11/20/2026 02:53 pm** | IE Communication Log – Week Ending November 20th, 2026.pdf | *Maura Coakley*
 - **Tue 11/17/2026 08:00 am** | IE Communication Log – Week Ending November 13th, 2026.docx | *Maura Coakley*
 - **Fri 11/06/2026 03:03 pm** | IE Communication Log – Week Ending November 6th, 2026 | *Maura Coakley*
 - **Fri 11/06/2026 02:31 pm** | IE Communication Log – Week Ending October 30, 2026 | *Maura Coakley*
@@ -32,7 +33,6 @@ New filings this cycle: 20 | SABESS-relevant: 1
 - **Fri 10/30/2026 03:51 pm** | Morgan County, Colorado's Motion to Intervene Out of Time | *County of Morgan*
 - **Tue 10/27/2026 02:01 pm** | CCSA Notice Regarding Merger | *Coalition for Community Solar Access, Inc.*
 - **Mon 10/19/2026 08:09 am** | IE Communication Log – Week Ending October 16, 2026 | *Maura Coakley*
-- **Mon 10/12/2026 02:10 pm** | C26-0655 Interim Commission Decision Approving Draft Bidder Survey | *Unknown* ⚡ [HIGH]
 
 ## [25V-0480E](https://www.dora.state.co.us/pls/efi/EFI.Show_Docket?p_session_id=&p_docket_id=25V-0480E): Public Service/Trial Staff/CEO/UCA - Joint Petition
 
@@ -76,6 +76,7 @@ BY PUBLIC SERVICE COMPANY OF COLORADO | *Public Service Company of Colorado*
 
 ## [24A-0547E](https://www.dora.state.co.us/pls/efi/EFI.Show_Docket?p_session_id=&p_docket_id=24A-0547E): 24A-0547E Public Service Company - Electric - DSP 2025-2029
 
+- **Fri 11/20/2026 01:21 pm** | Missiondata Comments on Green Button Connect Report (24A-0547E) | *Mission:data*
 - **Mon 10/26/2026 04:36 pm** | Commission Decision Granting Motion to Extend Comment Period | *Colorado Public Utilities Commission* ⚡ [HIGH]
 - **Tue 10/20/2026 12:42 pm** | Commission Decision Granting Application for Rehearing, Reargument, or Reconsideration of Decision No. C26-0583 | *Colorado Public Utilities Commission* ⚡ [HIGH]
 - **Fri 10/16/2026 02:52 pm** | NWA Independent Evaluator NWA IE Report | *DNV Energy Insights USA Inc.*
@@ -85,5 +86,4 @@ BY PUBLIC SERVICE COMPANY OF COLORADO | *Public Service Company of Colorado*
 - **Thu 10/01/2026 04:52 pm** | 24A-0547E Phase II DSP Report | *Public Service Company of Colorado*
 - **Wed 09/30/2026 02:20 pm** | 24A-0547E, PSCo Q3 Quarterly HCA Report | *Public Service Company of Colorado*
 - **Tue 09/22/2026 03:56 pm** | Application of Public Service Company of Colorado for Rehearing, Reargument, or Reconsideration of Decision No. C26-0583 | *Public Service Company of Colorado*
-- **Thu 09/10/2026 04:49 pm** | Commission Decision Granting Motion to Extend Comment Period | *Colorado Public Utilities Commission* ⚡ [HIGH]
 

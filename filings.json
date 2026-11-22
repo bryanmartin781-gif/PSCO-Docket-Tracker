@@ -43552,5 +43552,37 @@
       "riskLevel": "LOW",
       "implications": []
     }
+  },
+  {
+    "date": "Fri 11/20/2026 02:53 pm",
+    "parsedDate": "2026-11-20T00:00:00.000Z",
+    "title": "IE Communication Log – Week Ending November 20th, 2026.pdf",
+    "docType": "Compliance Filings",
+    "submitter": "Maura Coakley",
+    "confidentiality": "Non-confidential",
+    "docketId": "24A-0442E",
+    "proceedingName": "Public Service Company - 2024 JTS",
+    "fetchedAt": "2026-11-22T16:55:37.476Z",
+    "sabess": {
+      "isSABESSRelevant": false,
+      "riskLevel": "LOW",
+      "implications": []
+    }
+  },
+  {
+    "date": "Fri 11/20/2026 01:21 pm",
+    "parsedDate": "2026-11-20T00:00:00.000Z",
+    "title": "Missiondata Comments on Green Button Connect Report (24A-0547E)",
+    "docType": "Comments",
+    "submitter": "Mission:data",
+    "confidentiality": "Non-confidential",
+    "docketId": "24A-0547E",
+    "proceedingName": "24A-0547E Public Service Company - Electric - DSP 2025-2029",
+    "fetchedAt": "2026-11-22T16:56:54.021Z",
+    "sabess": {
+      "isSABESSRelevant": false,
+      "riskLevel": "LOW",
+      "implications": []
+    }
   }
 ]
