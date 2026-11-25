@@ -1,7 +1,7 @@
 # PSCO Docket Tracker
 
-Last updated: 2026-11-22T16:56:55.075Z
-New filings this cycle: 2 | SABESS-relevant: 0
+Last updated: 2026-11-25T19:01:46.073Z
+New filings this cycle: 12 | SABESS-relevant: 6
 
 ## Background Context
 
@@ -23,6 +23,7 @@ New filings this cycle: 2 | SABESS-relevant: 0
 
 ## [24A-0442E](https://www.dora.state.co.us/pls/efi/EFI.Show_Docket?p_session_id=&p_docket_id=24A-0442E): Public Service Company - 2024 JTS
 
+- **Tue 11/24/2026 04:41 pm** | C26-0781-I Interim Commission Decision Granting Late Intervention | *Colorado Public Utilities Commission* ⚡ [HIGH]
 - **Fri 11/20/2026 02:53 pm** | IE Communication Log – Week Ending November 20th, 2026.pdf | *Maura Coakley*
 - **Tue 11/17/2026 08:00 am** | IE Communication Log – Week Ending November 13th, 2026.docx | *Maura Coakley*
 - **Fri 11/06/2026 03:03 pm** | IE Communication Log – Week Ending November 6th, 2026 | *Maura Coakley*
@@ -32,36 +33,36 @@ New filings this cycle: 2 | SABESS-relevant: 0
 - **Mon 11/02/2026 04:26 pm** | Notice of Compliance Filing | *Public Service Company of Colorado*
 - **Fri 10/30/2026 03:51 pm** | Morgan County, Colorado's Motion to Intervene Out of Time | *County of Morgan*
 - **Tue 10/27/2026 02:01 pm** | CCSA Notice Regarding Merger | *Coalition for Community Solar Access, Inc.*
-- **Mon 10/19/2026 08:09 am** | IE Communication Log – Week Ending October 16, 2026 | *Maura Coakley*
 
 ## [25V-0480E](https://www.dora.state.co.us/pls/efi/EFI.Show_Docket?p_session_id=&p_docket_id=25V-0480E): Public Service/Trial Staff/CEO/UCA - Joint Petition
 
+- **Mon 11/23/2026 02:22 pm** | Monthly Comanche Report - November 2026 | *Public Service Company of Colorado* ⚡ [MEDIUM]
+- **Mon 11/23/2026 02:22 pm** | Appendix A, Sections 1-4 Supporting Appendices - November 2026 | *Public Service Company of Colorado*
+- **Mon 11/23/2026 02:22 pm** | Highly Confidential Executable Appendix B, Large Load Forecast - November 2026 | *Public Service Company of Colorado* ⚡ [CRITICAL]
+- **Mon 11/23/2026 02:22 pm** | Appendix B, Large Load Forecast - November 2026 (Public Slip Sheet) | *Public Service Company of Colorado* ⚡ [CRITICAL]
+- **Mon 11/23/2026 02:22 pm** | Executable Appendix A, Sections 1-4 Supporting Appendices - November 2026 | *Public Service Company of Colorado*
+- **Mon 11/23/2026 02:22 pm** | Highly Confidential Appendix B, Large Load Forecast - November 2026 | *Public Service Company of Colorado* ⚡ [CRITICAL]
 - **Thu 11/05/2026 01:00 am** | Public Comments | *Comment, Public*
 - **Wed 11/04/2026 01:00 am** | Public Comments | *Comment, Public*
 - **Thu 10/22/2026 02:25 pm** | Monthly Comanche Report - October 2026 | *Public Service Company of Colorado* ⚡ [MEDIUM]
 - **Thu 10/22/2026 02:25 pm** | Appendix A, Sections 1-4 Supporting Appendices - October 2026 | *Public Service Company of Colorado*
-- **Thu 10/22/2026 02:25 pm** | Highly Confidential Executable Appendix B, Large Load Forecast - October 2026 | *Public Service Company of Colorado* ⚡ [CRITICAL]
-- **Thu 10/22/2026 02:25 pm** | Highly Confidential Appendix B, Large Load Forecast - October 2026 | *Public Service Company of Colorado* ⚡ [CRITICAL]
-- **Thu 10/22/2026 02:25 pm** | Confidential Executable Appendix C, Bilateral Purchases - October 2026 | *Public Service Company of Colorado*
-- **Thu 10/22/2026 02:25 pm** | Confidential Appendix C, Bilateral Purchases - October 2026 | *Public Service Company of Colorado*
-- **Thu 10/22/2026 02:25 pm** | Appendix C, Bilateral Purchases - October 2026 (Public Slip Sheet) | *Public Service Company of Colorado*
-- **Thu 10/22/2026 02:25 pm** | Executable Appendix A, Sections 1-4 Supporting Appendices - October 2026 | *Public Service Company of Colorado*
 
 ## [26AL-0137E](https://www.dora.state.co.us/pls/efi/EFI.Show_Docket?p_session_id=&p_docket_id=26AL-0137E): Public Service Company - AL 2018 - Tariff 8 - Large Load
 
+- **Wed 11/25/2026 01:00 am** | Public Comments | *Comment, Public*
+- **Wed 11/25/2026 01:00 am** | Public Comment Attached File | *Comment, Public*
+- **Tue 11/24/2026 11:21 am** | Public Comment (2) Email | *Comment, Public*
+- **Mon 11/23/2026 05:32 pm** | Public Comment (1) Email | *Comment, Public*
 - **Mon 11/16/2026 04:45 pm** | Statement of Position of Public Service Company of Colorado - Large Load Tariff | *Public Service Company of Colorado*
 - **Mon 11/16/2026 04:38 pm** | Google LLC's Statement of Position | *Google LLC*
 - **Mon 11/16/2026 04:33 pm** | Climax's Statement of Position | *Climax Molybdenum Company*
 - **Mon 11/16/2026 04:32 pm** | Statement of Position of United Power, Inc. | *United Power, Inc.*
 - **Mon 11/16/2026 04:30 pm** | Hearing Exhibit 1306, Staff's Post-Hearing Statement of Position | *Colorado Public Utilities Commission*
 - **Mon 11/16/2026 04:29 pm** | Colorado Energy Consumers' Statement of Position | *Colorado Energy Consumers Group*
-- **Mon 11/16/2026 04:26 pm** | Statement of Position of the City of Boulder | *City of Boulder*
-- **Mon 11/16/2026 04:25 pm** | Walmart's Statement of Position | *Wal-Mart Stores, Inc. and Sam's West, Inc.*
-- **Mon 11/16/2026 04:21 pm** | Data Center Coalition's Statement of Position | *Data Center Coalition*
-- **Mon 11/16/2026 04:20 pm** | Statement of Position of Energy Outreach Colorado | *Energy Outreach Colorado*
 
 ## [25AL-0494E](https://www.dora.state.co.us/pls/efi/EFI.Show_Docket?p_session_id=&p_docket_id=25AL-0494E): Public Service Company AL 2006-Tariff 8 - Electric Rate Case
 
+- **Tue 11/24/2026 03:28 pm** | C26-0783 Commission Decision Denying Application for Rehearing, Reargument, or Reconsideration of Decision No. C26-0654 | *Colorado Public Utilities Commission* ⚡ [HIGH]
 - **Tue 11/03/2026 01:00 am** | Public Comments | *Comment, Public*
 - **Mon 11/02/2026 02:55 pm** | City of Boulder's Application for Rehearing, Reargument or Reconsideration of Decision C26-0654 | *City of Boulder*
 - **Wed 10/28/2026 11:58 am** | Notice of Filing of Public Service Company of Colorado within Proceeding No. 26A-0406E. | *Public Service Company of Colorado*
@@ -72,7 +73,6 @@ BY PUBLIC SERVICE COMPANY OF COLORADO | *Public Service Company of Colorado*
 - **Wed 10/14/2026 04:05 pm** | 26AL-XXXXE, Advice No. 2038-E, Executable Attachment 2, ARRR Cost of Service | *Public Service Company of Colorado* ⚡ [MEDIUM]
 - **Wed 10/14/2026 04:05 pm** | 26AL-XXXXE_Advice No. 2038 ERC Compliance Tariffs | *Public Service Company of Colorado*
 - **Wed 10/14/2026 04:05 pm** | 26AL-XXXXE, Advice No. 2038-E, ERC Compliance Tariffs, Redline | *Public Service Company of Colorado*
-- **Wed 10/14/2026 04:05 pm** | 26AL-XXXXE, Advice No. 2038-E, Attachment 2, ARRR Cost of Service | *Public Service Company of Colorado* ⚡ [MEDIUM]
 
 ## [24A-0547E](https://www.dora.state.co.us/pls/efi/EFI.Show_Docket?p_session_id=&p_docket_id=24A-0547E): 24A-0547E Public Service Company - Electric - DSP 2025-2029
 
