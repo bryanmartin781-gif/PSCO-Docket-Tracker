@@ -43818,5 +43818,156 @@
         }
       ]
     }
+  },
+  {
+    "date": "Wed 11/25/2026 01:05 pm",
+    "parsedDate": "2026-11-25T00:00:00.000Z",
+    "title": "Notice Regarding Phase II Transmission Modeling Methodology",
+    "docType": "Notification",
+    "submitter": "Public Service Company of Colorado",
+    "confidentiality": "Non-confidential",
+    "docketId": "24A-0442E",
+    "proceedingName": "Public Service Company - 2024 JTS",
+    "fetchedAt": "2026-11-28T17:24:14.871Z",
+    "sabess": {
+      "isSABESSRelevant": true,
+      "riskLevel": "HIGH",
+      "implications": [
+        {
+          "keyword": "transmission",
+          "risk": "HIGH",
+          "category": "Infrastructure",
+          "impact": "Transmission constraints in northern pocket (Fort Lupton) affect interconnection timing and headroom."
+        }
+      ]
+    }
+  },
+  {
+    "date": "Mon 11/16/2026 04:33 pm",
+    "parsedDate": "2026-11-16T00:00:00.000Z",
+    "title": "Climax Molybdenum Company's Statement of Position",
+    "docType": "Briefs/Statement Of Position",
+    "submitter": "Climax Molybdenum Company",
+    "confidentiality": "Non-confidential",
+    "docketId": "26AL-0137E",
+    "proceedingName": "Public Service Company - AL 2018 - Tariff 8 - Large Load",
+    "fetchedAt": "2026-11-28T17:24:35.403Z",
+    "sabess": {
+      "isSABESSRelevant": false,
+      "riskLevel": "LOW",
+      "implications": []
+    }
+  },
+  {
+    "date": "Mon 11/16/2026 04:30 pm",
+    "parsedDate": "2026-11-16T00:00:00.000Z",
+    "title": "Staff's Post-Hearing Statement of Position",
+    "docType": "Briefs/Statement Of Position",
+    "submitter": "Colorado Public Utilities Commission",
+    "confidentiality": "Non-confidential",
+    "docketId": "26AL-0137E",
+    "proceedingName": "Public Service Company - AL 2018 - Tariff 8 - Large Load",
+    "fetchedAt": "2026-11-28T17:24:35.403Z",
+    "sabess": {
+      "isSABESSRelevant": false,
+      "riskLevel": "LOW",
+      "implications": []
+    }
+  },
+  {
+    "date": "Mon 11/16/2026 04:25 pm",
+    "parsedDate": "2026-11-16T00:00:00.000Z",
+    "title": "Statement of Position of Walmart Inc.",
+    "docType": "Briefs/Statement Of Position",
+    "submitter": "Wal-Mart Stores, Inc. and Sam's West, Inc.",
+    "confidentiality": "Non-confidential",
+    "docketId": "26AL-0137E",
+    "proceedingName": "Public Service Company - AL 2018 - Tariff 8 - Large Load",
+    "fetchedAt": "2026-11-28T17:24:35.403Z",
+    "sabess": {
+      "isSABESSRelevant": false,
+      "riskLevel": "LOW",
+      "implications": []
+    }
+  },
+  {
+    "date": "Mon 11/16/2026 02:01 pm",
+    "parsedDate": "2026-11-16T00:00:00.000Z",
+    "title": "Rewiring America and Southwest Energy Efficiency Project's Statement of Position",
+    "docType": "Briefs/Statement Of Position",
+    "submitter": "Southwest Energy Efficiency Project",
+    "confidentiality": "Non-confidential",
+    "docketId": "26AL-0137E",
+    "proceedingName": "Public Service Company - AL 2018 - Tariff 8 - Large Load",
+    "fetchedAt": "2026-11-28T17:24:35.403Z",
+    "sabess": {
+      "isSABESSRelevant": false,
+      "riskLevel": "LOW",
+      "implications": []
+    }
+  },
+  {
+    "date": "Mon 11/16/2026 12:29 pm",
+    "parsedDate": "2026-11-16T00:00:00.000Z",
+    "title": "Post-Hearing Statement of Position of the Office of the Utility Consumer Advocate",
+    "docType": "Briefs/Statement Of Position",
+    "submitter": "Office of Utility Consumer Advocate",
+    "confidentiality": "Non-confidential",
+    "docketId": "26AL-0137E",
+    "proceedingName": "Public Service Company - AL 2018 - Tariff 8 - Large Load",
+    "fetchedAt": "2026-11-28T17:24:35.403Z",
+    "sabess": {
+      "isSABESSRelevant": false,
+      "riskLevel": "LOW",
+      "implications": []
+    }
+  },
+  {
+    "date": "Mon 11/16/2026 12:13 pm",
+    "parsedDate": "2026-11-16T00:00:00.000Z",
+    "title": "Statement of Position of the Corporate Energy Buyers Association",
+    "docType": "Briefs/Statement Of Position",
+    "submitter": "Corporate Energy Buyers Association",
+    "confidentiality": "Non-confidential",
+    "docketId": "26AL-0137E",
+    "proceedingName": "Public Service Company - AL 2018 - Tariff 8 - Large Load",
+    "fetchedAt": "2026-11-28T17:24:35.403Z",
+    "sabess": {
+      "isSABESSRelevant": false,
+      "riskLevel": "LOW",
+      "implications": []
+    }
+  },
+  {
+    "date": "Fri 11/13/2026 04:59 pm",
+    "parsedDate": "2026-11-13T00:00:00.000Z",
+    "title": "GreenLatinos' Statement of Position",
+    "docType": "Briefs/Statement Of Position",
+    "submitter": "GreenLatinos",
+    "confidentiality": "Non-confidential",
+    "docketId": "26AL-0137E",
+    "proceedingName": "Public Service Company - AL 2018 - Tariff 8 - Large Load",
+    "fetchedAt": "2026-11-28T17:24:35.403Z",
+    "sabess": {
+      "isSABESSRelevant": false,
+      "riskLevel": "LOW",
+      "implications": []
+    }
+  },
+  {
+    "date": "Fri 11/13/2026 12:28 pm",
+    "parsedDate": "2026-11-13T00:00:00.000Z",
+    "title": "Black Hills Colorado Electric, LLC's Statement of Position",
+    "docType": "Briefs/Statement Of Position",
+    "submitter": "Black Hills Colorado Electric, LLC",
+    "confidentiality": "Non-confidential",
+    "docketId": "26AL-0137E",
+    "proceedingName": "Public Service Company - AL 2018 - Tariff 8 - Large Load",
+    "fetchedAt": "2026-11-28T17:24:35.403Z",
+    "sabess": {
+      "isSABESSRelevant": false,
+      "riskLevel": "LOW",
+      "implications": []
+    }
   }
 ]

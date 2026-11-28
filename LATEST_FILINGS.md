@@ -1,7 +1,7 @@
 # PSCO Docket Tracker
 
-Last updated: 2026-11-25T19:01:46.073Z
-New filings this cycle: 12 | SABESS-relevant: 6
+Last updated: 2026-11-28T17:25:23.803Z
+New filings this cycle: 9 | SABESS-relevant: 1
 
 ## Background Context
 
@@ -23,6 +23,7 @@ New filings this cycle: 12 | SABESS-relevant: 6
 
 ## [24A-0442E](https://www.dora.state.co.us/pls/efi/EFI.Show_Docket?p_session_id=&p_docket_id=24A-0442E): Public Service Company - 2024 JTS
 
+- **Wed 11/25/2026 01:05 pm** | Notice Regarding Phase II Transmission Modeling Methodology | *Public Service Company of Colorado* ⚡ [HIGH]
 - **Tue 11/24/2026 04:41 pm** | C26-0781-I Interim Commission Decision Granting Late Intervention | *Colorado Public Utilities Commission* ⚡ [HIGH]
 - **Fri 11/20/2026 02:53 pm** | IE Communication Log – Week Ending November 20th, 2026.pdf | *Maura Coakley*
 - **Tue 11/17/2026 08:00 am** | IE Communication Log – Week Ending November 13th, 2026.docx | *Maura Coakley*
@@ -32,7 +33,6 @@ New filings this cycle: 12 | SABESS-relevant: 6
 - **Fri 11/06/2026 01:48 pm** | Attachment A, Accion Contract for IE Services | *Public Service Company of Colorado*
 - **Mon 11/02/2026 04:26 pm** | Notice of Compliance Filing | *Public Service Company of Colorado*
 - **Fri 10/30/2026 03:51 pm** | Morgan County, Colorado's Motion to Intervene Out of Time | *County of Morgan*
-- **Tue 10/27/2026 02:01 pm** | CCSA Notice Regarding Merger | *Coalition for Community Solar Access, Inc.*
 
 ## [25V-0480E](https://www.dora.state.co.us/pls/efi/EFI.Show_Docket?p_session_id=&p_docket_id=25V-0480E): Public Service/Trial Staff/CEO/UCA - Joint Petition
 
@@ -56,9 +56,9 @@ New filings this cycle: 12 | SABESS-relevant: 6
 - **Mon 11/16/2026 04:45 pm** | Statement of Position of Public Service Company of Colorado - Large Load Tariff | *Public Service Company of Colorado*
 - **Mon 11/16/2026 04:38 pm** | Google LLC's Statement of Position | *Google LLC*
 - **Mon 11/16/2026 04:33 pm** | Climax's Statement of Position | *Climax Molybdenum Company*
+- **Mon 11/16/2026 04:33 pm** | Climax Molybdenum Company's Statement of Position | *Climax Molybdenum Company*
 - **Mon 11/16/2026 04:32 pm** | Statement of Position of United Power, Inc. | *United Power, Inc.*
 - **Mon 11/16/2026 04:30 pm** | Hearing Exhibit 1306, Staff's Post-Hearing Statement of Position | *Colorado Public Utilities Commission*
-- **Mon 11/16/2026 04:29 pm** | Colorado Energy Consumers' Statement of Position | *Colorado Energy Consumers Group*
 
 ## [25AL-0494E](https://www.dora.state.co.us/pls/efi/EFI.Show_Docket?p_session_id=&p_docket_id=25AL-0494E): Public Service Company AL 2006-Tariff 8 - Electric Rate Case
 
