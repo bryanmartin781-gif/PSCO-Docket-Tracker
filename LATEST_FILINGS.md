@@ -1,7 +1,7 @@
 # PSCO Docket Tracker
 
-Last updated: 2026-11-28T17:25:23.803Z
-New filings this cycle: 9 | SABESS-relevant: 1
+Last updated: 2026-12-02T06:37:01.200Z
+New filings this cycle: 11 | SABESS-relevant: 1
 
 ## Background Context
 
@@ -23,6 +23,7 @@ New filings this cycle: 9 | SABESS-relevant: 1
 
 ## [24A-0442E](https://www.dora.state.co.us/pls/efi/EFI.Show_Docket?p_session_id=&p_docket_id=24A-0442E): Public Service Company - 2024 JTS
 
+- **Tue 12/01/2026 12:52 pm** | C26-0793 Interim Decision Granting Motion to Approve Independent Evaluator Contract | *Colorado Public Utilities Commission* ⚡ [HIGH]
 - **Wed 11/25/2026 01:05 pm** | Notice Regarding Phase II Transmission Modeling Methodology | *Public Service Company of Colorado* ⚡ [HIGH]
 - **Tue 11/24/2026 04:41 pm** | C26-0781-I Interim Commission Decision Granting Late Intervention | *Colorado Public Utilities Commission* ⚡ [HIGH]
 - **Fri 11/20/2026 02:53 pm** | IE Communication Log – Week Ending November 20th, 2026.pdf | *Maura Coakley*
@@ -32,7 +33,6 @@ New filings this cycle: 9 | SABESS-relevant: 1
 - **Fri 11/06/2026 01:48 pm** | Motion to Approve Independent Evaluator Contract | *Public Service Company of Colorado*
 - **Fri 11/06/2026 01:48 pm** | Attachment A, Accion Contract for IE Services | *Public Service Company of Colorado*
 - **Mon 11/02/2026 04:26 pm** | Notice of Compliance Filing | *Public Service Company of Colorado*
-- **Fri 10/30/2026 03:51 pm** | Morgan County, Colorado's Motion to Intervene Out of Time | *County of Morgan*
 
 ## [25V-0480E](https://www.dora.state.co.us/pls/efi/EFI.Show_Docket?p_session_id=&p_docket_id=25V-0480E): Public Service/Trial Staff/CEO/UCA - Joint Petition
 
@@ -49,6 +49,7 @@ New filings this cycle: 9 | SABESS-relevant: 1
 
 ## [26AL-0137E](https://www.dora.state.co.us/pls/efi/EFI.Show_Docket?p_session_id=&p_docket_id=26AL-0137E): Public Service Company - AL 2018 - Tariff 8 - Large Load
 
+- **Tue 12/01/2026 08:00 am** | Public Comment (1) Email | *Comment, Public*
 - **Wed 11/25/2026 01:00 am** | Public Comments | *Comment, Public*
 - **Wed 11/25/2026 01:00 am** | Public Comment Attached File | *Comment, Public*
 - **Tue 11/24/2026 11:21 am** | Public Comment (2) Email | *Comment, Public*
@@ -58,21 +59,19 @@ New filings this cycle: 9 | SABESS-relevant: 1
 - **Mon 11/16/2026 04:33 pm** | Climax's Statement of Position | *Climax Molybdenum Company*
 - **Mon 11/16/2026 04:33 pm** | Climax Molybdenum Company's Statement of Position | *Climax Molybdenum Company*
 - **Mon 11/16/2026 04:32 pm** | Statement of Position of United Power, Inc. | *United Power, Inc.*
-- **Mon 11/16/2026 04:30 pm** | Hearing Exhibit 1306, Staff's Post-Hearing Statement of Position | *Colorado Public Utilities Commission*
 
 ## [25AL-0494E](https://www.dora.state.co.us/pls/efi/EFI.Show_Docket?p_session_id=&p_docket_id=25AL-0494E): Public Service Company AL 2006-Tariff 8 - Electric Rate Case
 
+- **Tue 12/01/2026 04:25 pm** | Report - EAP & GAP Implementation | *Public Service Company of Colorado*
+- **Tue 12/01/2026 04:25 pm** | Attachment B, PSCo EAP-GAP Program Letter | *Public Service Company of Colorado*
+- **Tue 12/01/2026 04:25 pm** | Attachment C, PSCo EAP-GAP Approval Letter | *Public Service Company of Colorado*
+- **Tue 12/01/2026 04:25 pm** | Attachment E, PSCo EAP-GAP Reenrollment Letter | *Public Service Company of Colorado*
+- **Tue 12/01/2026 04:25 pm** | Attachment F, PSCo EAP-GAP Removal Letter | *Public Service Company of Colorado*
+- **Tue 12/01/2026 04:25 pm** | Attachment G, PSCo Energy Affordability Campaign Email | *Public Service Company of Colorado*
+- **Tue 12/01/2026 04:25 pm** | Attachment A, PSCo PIPP Application | *Public Service Company of Colorado*
+- **Tue 12/01/2026 04:25 pm** | Attachment D, PSCo EAP-GAP Denial Letter | *Public Service Company of Colorado*
 - **Tue 11/24/2026 03:28 pm** | C26-0783 Commission Decision Denying Application for Rehearing, Reargument, or Reconsideration of Decision No. C26-0654 | *Colorado Public Utilities Commission* ⚡ [HIGH]
 - **Tue 11/03/2026 01:00 am** | Public Comments | *Comment, Public*
-- **Mon 11/02/2026 02:55 pm** | City of Boulder's Application for Rehearing, Reargument or Reconsideration of Decision C26-0654 | *City of Boulder*
-- **Wed 10/28/2026 11:58 am** | Notice of Filing of Public Service Company of Colorado within Proceeding No. 26A-0406E. | *Public Service Company of Colorado*
-- **Thu 10/15/2026 01:09 pm** | 25AL-0494E, Corrected Notice of Compliance Filing | *Public Service Company of Colorado*
-- **Thu 10/15/2026 08:00 am** | NOTICE OF COMPLIANCE FILING
-BY PUBLIC SERVICE COMPANY OF COLORADO | *Public Service Company of Colorado*
-- **Thu 10/15/2026 01:00 am** | Public Comments | *Comment, Public*
-- **Wed 10/14/2026 04:05 pm** | 26AL-XXXXE, Advice No. 2038-E, Executable Attachment 2, ARRR Cost of Service | *Public Service Company of Colorado* ⚡ [MEDIUM]
-- **Wed 10/14/2026 04:05 pm** | 26AL-XXXXE_Advice No. 2038 ERC Compliance Tariffs | *Public Service Company of Colorado*
-- **Wed 10/14/2026 04:05 pm** | 26AL-XXXXE, Advice No. 2038-E, ERC Compliance Tariffs, Redline | *Public Service Company of Colorado*
 
 ## [24A-0547E](https://www.dora.state.co.us/pls/efi/EFI.Show_Docket?p_session_id=&p_docket_id=24A-0547E): 24A-0547E Public Service Company - Electric - DSP 2025-2029
 
