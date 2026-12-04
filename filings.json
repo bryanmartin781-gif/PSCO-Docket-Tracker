@@ -44152,5 +44152,21 @@
       "riskLevel": "LOW",
       "implications": []
     }
+  },
+  {
+    "date": "Wed 11/25/2026 01:00 am",
+    "parsedDate": "2026-11-25T00:00:00.000Z",
+    "title": "Public Comments (1)",
+    "docType": "Comments",
+    "submitter": "Comment, Public",
+    "confidentiality": "Non-confidential",
+    "docketId": "26AL-0137E",
+    "proceedingName": "Public Service Company - AL 2018 - Tariff 8 - Large Load",
+    "fetchedAt": "2026-12-04T17:45:18.697Z",
+    "sabess": {
+      "isSABESSRelevant": false,
+      "riskLevel": "LOW",
+      "implications": []
+    }
   }
 ]
