@@ -1,7 +1,7 @@
 # PSCO Docket Tracker
 
-Last updated: 2026-12-04T17:46:07.290Z
-New filings this cycle: 1 | SABESS-relevant: 0
+Last updated: 2026-12-07T22:33:46.820Z
+New filings this cycle: 3 | SABESS-relevant: 0
 
 ## Background Context
 
@@ -10,6 +10,7 @@ New filings this cycle: 1 | SABESS-relevant: 0
 
 ## [21A-0141E](https://www.dora.state.co.us/pls/efi/EFI.Show_Docket?p_session_id=&p_docket_id=21A-0141E): Public Service of Colorado - 2021 ERP and CEP
 
+- **Fri 12/04/2026 02:15 pm** | The Colorado Independent Energy Association Comments on the Quarterly Status Report of the Independent Auditor Findings | *Colorado Independent Energy Association*
 - **Mon 11/16/2026 09:56 am** | Highly Confidential November NTP IPP Contracting Status Report | *Public Service Company of Colorado*
 - **Mon 11/16/2026 09:56 am** | November NTP IPP Contracting Status Report | *Public Service Company of Colorado*
 - **Mon 11/09/2026 08:00 am** | Quarterly Status Report on Independent Auditor Findings 2026 Quarter 3 - Clean Energy Plan Delivery Plan | *Public Service Company of Colorado*
@@ -19,10 +20,11 @@ New filings this cycle: 1 | SABESS-relevant: 0
 - **Mon 11/09/2026 08:00 am** | Highly Confidential Attachment B (Public Slip Sheet) | *Public Service Company of Colorado*
 - **Wed 11/04/2026 02:54 pm** | C26-0724-I Interim Commission Decision Granting Request for Late Intervention and Waiving Response Time | *Colorado Public Utilities Commission* ⚡ [HIGH]
 - **Fri 10/16/2026 01:35 pm** | 21A-0141E - JP Development Holdings - Petition for Late Intervention | *JP Development Holdings LLC*
-- **Fri 10/16/2026 01:35 pm** | Unopposed Motion to Intervene Out of Time and Request for Waiver of Response Time of JP Development Holdings LLC | *JP Development Holdings LLC*
 
 ## [24A-0442E](https://www.dora.state.co.us/pls/efi/EFI.Show_Docket?p_session_id=&p_docket_id=24A-0442E): Public Service Company - 2024 JTS
 
+- **Mon 12/07/2026 08:00 am** | IE Communication Log – Week Ending December 4th, 2026 | *Maura Coakley*
+- **Mon 12/07/2026 08:00 am** | IE Communication Log – Week Ending November 28, 2026 | *Maura Coakley*
 - **Tue 12/01/2026 12:52 pm** | C26-0793 Interim Decision Granting Motion to Approve Independent Evaluator Contract | *Colorado Public Utilities Commission* ⚡ [HIGH]
 - **Wed 11/25/2026 01:05 pm** | Notice Regarding Phase II Transmission Modeling Methodology | *Public Service Company of Colorado* ⚡ [HIGH]
 - **Tue 11/24/2026 04:41 pm** | C26-0781-I Interim Commission Decision Granting Late Intervention | *Colorado Public Utilities Commission* ⚡ [HIGH]
@@ -31,8 +33,6 @@ New filings this cycle: 1 | SABESS-relevant: 0
 - **Fri 11/06/2026 03:03 pm** | IE Communication Log – Week Ending November 6th, 2026 | *Maura Coakley*
 - **Fri 11/06/2026 02:31 pm** | IE Communication Log – Week Ending October 30, 2026 | *Maura Coakley*
 - **Fri 11/06/2026 01:48 pm** | Motion to Approve Independent Evaluator Contract | *Public Service Company of Colorado*
-- **Fri 11/06/2026 01:48 pm** | Attachment A, Accion Contract for IE Services | *Public Service Company of Colorado*
-- **Mon 11/02/2026 04:26 pm** | Notice of Compliance Filing | *Public Service Company of Colorado*
 
 ## [25V-0480E](https://www.dora.state.co.us/pls/efi/EFI.Show_Docket?p_session_id=&p_docket_id=25V-0480E): Public Service/Trial Staff/CEO/UCA - Joint Petition
 
