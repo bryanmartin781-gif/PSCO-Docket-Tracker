@@ -1,7 +1,7 @@
 # PSCO Docket Tracker
 
-Last updated: 2026-12-07T22:33:46.820Z
-New filings this cycle: 3 | SABESS-relevant: 0
+Last updated: 2026-12-11T02:23:46.703Z
+New filings this cycle: 4 | SABESS-relevant: 1
 
 ## Background Context
 
@@ -49,6 +49,9 @@ New filings this cycle: 3 | SABESS-relevant: 0
 
 ## [26AL-0137E](https://www.dora.state.co.us/pls/efi/EFI.Show_Docket?p_session_id=&p_docket_id=26AL-0137E): Public Service Company - AL 2018 - Tariff 8 - Large Load
 
+- **Wed 12/09/2026 01:00 am** | Public Comments | *Comment, Public*
+- **Wed 12/09/2026 01:00 am** | Public Comment Attached File | *Comment, Public*
+- **Tue 12/08/2026 04:19 pm** | Public Comments | *Comment, Public*
 - **Tue 12/01/2026 08:00 am** | Public Comment (1) Email | *Comment, Public*
 - **Wed 11/25/2026 01:00 am** | Public Comments | *Comment, Public*
 - **Wed 11/25/2026 01:00 am** | Public Comment Attached File | *Comment, Public*
@@ -56,9 +59,6 @@ New filings this cycle: 3 | SABESS-relevant: 0
 - **Tue 11/24/2026 11:21 am** | Public Comment (2) Email | *Comment, Public*
 - **Mon 11/23/2026 05:32 pm** | Public Comment (1) Email | *Comment, Public*
 - **Mon 11/16/2026 04:45 pm** | Statement of Position of Public Service Company of Colorado - Large Load Tariff | *Public Service Company of Colorado*
-- **Mon 11/16/2026 04:38 pm** | Google LLC's Statement of Position | *Google LLC*
-- **Mon 11/16/2026 04:33 pm** | Climax's Statement of Position | *Climax Molybdenum Company*
-- **Mon 11/16/2026 04:33 pm** | Climax Molybdenum Company's Statement of Position | *Climax Molybdenum Company*
 
 ## [25AL-0494E](https://www.dora.state.co.us/pls/efi/EFI.Show_Docket?p_session_id=&p_docket_id=25AL-0494E): Public Service Company AL 2006-Tariff 8 - Electric Rate Case
 
