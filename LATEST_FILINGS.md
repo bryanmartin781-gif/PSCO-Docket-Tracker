@@ -1,7 +1,7 @@
 # PSCO Docket Tracker
 
-Last updated: 2026-12-14T00:36:18.792Z
-New filings this cycle: 3 | SABESS-relevant: 1
+Last updated: 2026-12-16T19:20:30.105Z
+New filings this cycle: 4 | SABESS-relevant: 0
 
 ## Background Context
 
@@ -10,6 +10,8 @@ New filings this cycle: 3 | SABESS-relevant: 1
 
 ## [21A-0141E](https://www.dora.state.co.us/pls/efi/EFI.Show_Docket?p_session_id=&p_docket_id=21A-0141E): Public Service of Colorado - 2021 ERP and CEP
 
+- **Tue 12/15/2026 02:34 pm** | December NTP IPP Contracting Status Report | *Public Service Company of Colorado*
+- **Tue 12/15/2026 02:34 pm** | Highly Confidential December NTP IPP Contracting Status Report | *Public Service Company of Colorado*
 - **Fri 12/11/2026 01:45 pm** | 2026 PUC Water Reporting | *Public Service Company of Colorado*
 - **Fri 12/11/2026 01:45 pm** | Attachment to 2026 Water Reporting Letter | *Public Service Company of Colorado*
 - **Fri 12/04/2026 02:15 pm** | The Colorado Independent Energy Association Comments on the Quarterly Status Report of the Independent Auditor Findings | *Colorado Independent Energy Association*
@@ -18,8 +20,6 @@ New filings this cycle: 3 | SABESS-relevant: 1
 - **Mon 11/09/2026 08:00 am** | Quarterly Status Report on Independent Auditor Findings 2026 Quarter 3 - Clean Energy Plan Delivery Plan | *Public Service Company of Colorado*
 - **Mon 11/09/2026 08:00 am** | Highly Confidential Attachment A - Q3 Executive Report | *Public Service Company of Colorado*
 - **Mon 11/09/2026 08:00 am** | Highly Confidential Attachment A - Executive Summary Report (Public Slip Sheet) | *Public Service Company of Colorado*
-- **Mon 11/09/2026 08:00 am** | Highly Confidential Attachment B | *Public Service Company of Colorado*
-- **Mon 11/09/2026 08:00 am** | Highly Confidential Attachment B (Public Slip Sheet) | *Public Service Company of Colorado*
 
 ## [24A-0442E](https://www.dora.state.co.us/pls/efi/EFI.Show_Docket?p_session_id=&p_docket_id=24A-0442E): Public Service Company - 2024 JTS
 
@@ -50,6 +50,7 @@ New filings this cycle: 3 | SABESS-relevant: 1
 ## [26AL-0137E](https://www.dora.state.co.us/pls/efi/EFI.Show_Docket?p_session_id=&p_docket_id=26AL-0137E): Public Service Company - AL 2018 - Tariff 8 - Large Load
 
 - **Fri 12/11/2026 01:46 pm** | C26-0828 Interim Commission Decision Requiring Filing of Updated Tariff Sheets | *Colorado Public Utilities Commission* ⚡ [HIGH]
+- **Fri 12/11/2026 08:00 am** | Public Comment (1) Transcribed Voice Message | *Comment, Public*
 - **Wed 12/09/2026 01:00 am** | Public Comments | *Comment, Public*
 - **Wed 12/09/2026 01:00 am** | Public Comment Attached File | *Comment, Public*
 - **Tue 12/08/2026 04:19 pm** | Public Comments | *Comment, Public*
@@ -58,7 +59,6 @@ New filings this cycle: 3 | SABESS-relevant: 1
 - **Wed 11/25/2026 01:00 am** | Public Comment Attached File | *Comment, Public*
 - **Wed 11/25/2026 01:00 am** | Public Comments (1) | *Comment, Public*
 - **Tue 11/24/2026 11:21 am** | Public Comment (2) Email | *Comment, Public*
-- **Mon 11/23/2026 05:32 pm** | Public Comment (1) Email | *Comment, Public*
 
 ## [25AL-0494E](https://www.dora.state.co.us/pls/efi/EFI.Show_Docket?p_session_id=&p_docket_id=25AL-0494E): Public Service Company AL 2006-Tariff 8 - Electric Rate Case
 
