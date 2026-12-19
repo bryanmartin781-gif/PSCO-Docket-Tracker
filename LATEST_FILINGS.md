@@ -1,7 +1,7 @@
 # PSCO Docket Tracker
 
-Last updated: 2026-12-16T19:20:30.105Z
-New filings this cycle: 4 | SABESS-relevant: 0
+Last updated: 2026-12-19T14:55:08.824Z
+New filings this cycle: 6 | SABESS-relevant: 2
 
 ## Background Context
 
@@ -49,16 +49,16 @@ New filings this cycle: 4 | SABESS-relevant: 0
 
 ## [26AL-0137E](https://www.dora.state.co.us/pls/efi/EFI.Show_Docket?p_session_id=&p_docket_id=26AL-0137E): Public Service Company - AL 2018 - Tariff 8 - Large Load
 
+- **Fri 12/18/2026 12:57 pm** | Notice of Filing Revised Tariff Sheets Pursuant to Decision No. C26-0828 | *Public Service Company of Colorado*
+- **Fri 12/18/2026 12:57 pm** | Executable Attachment 3, TL Rate Calculation | *Public Service Company of Colorado*
+- **Fri 12/18/2026 12:57 pm** | Attachment 3, TL Rate Calculation | *Public Service Company of Colorado*
+- **Fri 12/18/2026 12:57 pm** | Attachment 2, Transmission Line Extension Policy | *Public Service Company of Colorado* ⚡ [HIGH]
+- **Fri 12/18/2026 12:57 pm** | Attachment 1, Transmission Large - Service TL | *Public Service Company of Colorado* ⚡ [HIGH]
 - **Fri 12/11/2026 01:46 pm** | C26-0828 Interim Commission Decision Requiring Filing of Updated Tariff Sheets | *Colorado Public Utilities Commission* ⚡ [HIGH]
 - **Fri 12/11/2026 08:00 am** | Public Comment (1) Transcribed Voice Message | *Comment, Public*
 - **Wed 12/09/2026 01:00 am** | Public Comments | *Comment, Public*
 - **Wed 12/09/2026 01:00 am** | Public Comment Attached File | *Comment, Public*
 - **Tue 12/08/2026 04:19 pm** | Public Comments | *Comment, Public*
-- **Tue 12/01/2026 08:00 am** | Public Comment (1) Email | *Comment, Public*
-- **Wed 11/25/2026 01:00 am** | Public Comments | *Comment, Public*
-- **Wed 11/25/2026 01:00 am** | Public Comment Attached File | *Comment, Public*
-- **Wed 11/25/2026 01:00 am** | Public Comments (1) | *Comment, Public*
-- **Tue 11/24/2026 11:21 am** | Public Comment (2) Email | *Comment, Public*
 
 ## [25AL-0494E](https://www.dora.state.co.us/pls/efi/EFI.Show_Docket?p_session_id=&p_docket_id=25AL-0494E): Public Service Company AL 2006-Tariff 8 - Electric Rate Case
 
@@ -75,6 +75,7 @@ New filings this cycle: 4 | SABESS-relevant: 0
 
 ## [24A-0547E](https://www.dora.state.co.us/pls/efi/EFI.Show_Docket?p_session_id=&p_docket_id=24A-0547E): 24A-0547E Public Service Company - Electric - DSP 2025-2029
 
+- **Wed 12/16/2026 04:01 pm** | 24A-0547E, Notice of Intent to File Reply Comments | *Public Service Company of Colorado*
 - **Fri 11/20/2026 01:21 pm** | Missiondata Comments on Green Button Connect Report (24A-0547E) | *Mission:data*
 - **Mon 10/26/2026 04:36 pm** | Commission Decision Granting Motion to Extend Comment Period | *Colorado Public Utilities Commission* ⚡ [HIGH]
 - **Tue 10/20/2026 12:42 pm** | Commission Decision Granting Application for Rehearing, Reargument, or Reconsideration of Decision No. C26-0583 | *Colorado Public Utilities Commission* ⚡ [HIGH]
@@ -84,5 +85,4 @@ New filings this cycle: 4 | SABESS-relevant: 0
 - **Fri 10/02/2026 04:26 pm** | 24A-0547E, PSCo HCA Data Validation Plan Report | *Public Service Company of Colorado*
 - **Thu 10/01/2026 04:52 pm** | 24A-0547E Phase II DSP Report | *Public Service Company of Colorado*
 - **Wed 09/30/2026 02:20 pm** | 24A-0547E, PSCo Q3 Quarterly HCA Report | *Public Service Company of Colorado*
-- **Tue 09/22/2026 03:56 pm** | Application of Public Service Company of Colorado for Rehearing, Reargument, or Reconsideration of Decision No. C26-0583 | *Public Service Company of Colorado*
 
