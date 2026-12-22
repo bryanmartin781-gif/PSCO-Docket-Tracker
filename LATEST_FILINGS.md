@@ -1,7 +1,7 @@
 # PSCO Docket Tracker
 
-Last updated: 2026-12-19T14:55:08.824Z
-New filings this cycle: 6 | SABESS-relevant: 2
+Last updated: 2026-12-22T16:32:24.546Z
+New filings this cycle: 0 | SABESS-relevant: 0
 
 ## Background Context
 
