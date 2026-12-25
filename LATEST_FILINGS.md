@@ -1,7 +1,7 @@
 # PSCO Docket Tracker
 
-Last updated: 2026-12-22T16:32:24.546Z
-New filings this cycle: 0 | SABESS-relevant: 0
+Last updated: 2026-12-25T16:17:34.808Z
+New filings this cycle: 9 | SABESS-relevant: 4
 
 ## Background Context
 
@@ -10,6 +10,7 @@ New filings this cycle: 0 | SABESS-relevant: 0
 
 ## [21A-0141E](https://www.dora.state.co.us/pls/efi/EFI.Show_Docket?p_session_id=&p_docket_id=21A-0141E): Public Service of Colorado - 2021 ERP and CEP
 
+- **Tue 12/22/2026 01:18 pm** | Notice of Public Service Filing in Compliance with Rule 3613(i) | *Public Service Company of Colorado*
 - **Tue 12/15/2026 02:34 pm** | December NTP IPP Contracting Status Report | *Public Service Company of Colorado*
 - **Tue 12/15/2026 02:34 pm** | Highly Confidential December NTP IPP Contracting Status Report | *Public Service Company of Colorado*
 - **Fri 12/11/2026 01:45 pm** | 2026 PUC Water Reporting | *Public Service Company of Colorado*
@@ -19,7 +20,6 @@ New filings this cycle: 0 | SABESS-relevant: 0
 - **Mon 11/16/2026 09:56 am** | November NTP IPP Contracting Status Report | *Public Service Company of Colorado*
 - **Mon 11/09/2026 08:00 am** | Quarterly Status Report on Independent Auditor Findings 2026 Quarter 3 - Clean Energy Plan Delivery Plan | *Public Service Company of Colorado*
 - **Mon 11/09/2026 08:00 am** | Highly Confidential Attachment A - Q3 Executive Report | *Public Service Company of Colorado*
-- **Mon 11/09/2026 08:00 am** | Highly Confidential Attachment A - Executive Summary Report (Public Slip Sheet) | *Public Service Company of Colorado*
 
 ## [24A-0442E](https://www.dora.state.co.us/pls/efi/EFI.Show_Docket?p_session_id=&p_docket_id=24A-0442E): Public Service Company - 2024 JTS
 
@@ -36,19 +36,21 @@ New filings this cycle: 0 | SABESS-relevant: 0
 
 ## [25V-0480E](https://www.dora.state.co.us/pls/efi/EFI.Show_Docket?p_session_id=&p_docket_id=25V-0480E): Public Service/Trial Staff/CEO/UCA - Joint Petition
 
+- **Tue 12/22/2026 03:16 pm** | Monthly Comanche Report - December 2026 | *Public Service Company of Colorado* ⚡ [MEDIUM]
+- **Tue 12/22/2026 03:16 pm** | Appendix A, Sections 1-4 Supporting Appendices - December 2026 | *Public Service Company of Colorado*
+- **Tue 12/22/2026 03:16 pm** | Highly Confidential Appendix B, Large Load Forecast - December 2026 | *Public Service Company of Colorado* ⚡ [CRITICAL]
+- **Tue 12/22/2026 03:16 pm** | Appendix B, Large Load Forecast - December 2026 (Public Slip Sheet) | *Public Service Company of Colorado* ⚡ [CRITICAL]
+- **Tue 12/22/2026 03:16 pm** | Executable Appendix A, Sections 1-4 Supporting Appendices - December 2026 | *Public Service Company of Colorado*
+- **Tue 12/22/2026 03:16 pm** | Highly Confidential Executable Appendix B, Large Load Forecast - December 2026 | *Public Service Company of Colorado* ⚡ [CRITICAL]
 - **Mon 11/23/2026 02:22 pm** | Monthly Comanche Report - November 2026 | *Public Service Company of Colorado* ⚡ [MEDIUM]
 - **Mon 11/23/2026 02:22 pm** | Appendix A, Sections 1-4 Supporting Appendices - November 2026 | *Public Service Company of Colorado*
 - **Mon 11/23/2026 02:22 pm** | Highly Confidential Executable Appendix B, Large Load Forecast - November 2026 | *Public Service Company of Colorado* ⚡ [CRITICAL]
 - **Mon 11/23/2026 02:22 pm** | Appendix B, Large Load Forecast - November 2026 (Public Slip Sheet) | *Public Service Company of Colorado* ⚡ [CRITICAL]
-- **Mon 11/23/2026 02:22 pm** | Executable Appendix A, Sections 1-4 Supporting Appendices - November 2026 | *Public Service Company of Colorado*
-- **Mon 11/23/2026 02:22 pm** | Highly Confidential Appendix B, Large Load Forecast - November 2026 | *Public Service Company of Colorado* ⚡ [CRITICAL]
-- **Thu 11/05/2026 01:00 am** | Public Comments | *Comment, Public*
-- **Wed 11/04/2026 01:00 am** | Public Comments | *Comment, Public*
-- **Thu 10/22/2026 02:25 pm** | Monthly Comanche Report - October 2026 | *Public Service Company of Colorado* ⚡ [MEDIUM]
-- **Thu 10/22/2026 02:25 pm** | Appendix A, Sections 1-4 Supporting Appendices - October 2026 | *Public Service Company of Colorado*
 
 ## [26AL-0137E](https://www.dora.state.co.us/pls/efi/EFI.Show_Docket?p_session_id=&p_docket_id=26AL-0137E): Public Service Company - AL 2018 - Tariff 8 - Large Load
 
+- **Tue 12/22/2026 08:00 am** | Public Comment (1) Email | *Comment, Public*
+- **Mon 12/21/2026 04:40 am** | Public Comment (1) Email | *Comment, Public*
 - **Fri 12/18/2026 12:57 pm** | Notice of Filing Revised Tariff Sheets Pursuant to Decision No. C26-0828 | *Public Service Company of Colorado*
 - **Fri 12/18/2026 12:57 pm** | Executable Attachment 3, TL Rate Calculation | *Public Service Company of Colorado*
 - **Fri 12/18/2026 12:57 pm** | Attachment 3, TL Rate Calculation | *Public Service Company of Colorado*
@@ -57,8 +59,6 @@ New filings this cycle: 0 | SABESS-relevant: 0
 - **Fri 12/11/2026 01:46 pm** | C26-0828 Interim Commission Decision Requiring Filing of Updated Tariff Sheets | *Colorado Public Utilities Commission* ⚡ [HIGH]
 - **Fri 12/11/2026 08:00 am** | Public Comment (1) Transcribed Voice Message | *Comment, Public*
 - **Wed 12/09/2026 01:00 am** | Public Comments | *Comment, Public*
-- **Wed 12/09/2026 01:00 am** | Public Comment Attached File | *Comment, Public*
-- **Tue 12/08/2026 04:19 pm** | Public Comments | *Comment, Public*
 
 ## [25AL-0494E](https://www.dora.state.co.us/pls/efi/EFI.Show_Docket?p_session_id=&p_docket_id=25AL-0494E): Public Service Company AL 2006-Tariff 8 - Electric Rate Case
 
